@@ -1,0 +1,79 @@
+
+*{
+   margin: 0;
+}
+h1{
+   background-color:blanchedalmond;
+   color:black;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: larger;
+   text-align:center;
+   border-style:solid;
+   border-color: black;
+   border-width: 2px;
+   border-radius: 30px;
+   padding: 20px;
+   margin-bottom: 30px;
+}
+
+.text{
+   padding: 20px;
+   background-color: brown;
+   width: 80%;
+   height: 40%;
+   margin: auto;
+   border-style: groove;
+   border-color: black;
+   border-width: 2px;
+   border-radius: 10px;
+   color: black;
+   font-size: large;
+   margin-bottom: 20px;
+
+}
+   
+.demo{
+   text-align: center;
+   background-color: brown;
+   border-style: groove;
+   border-color: black;
+   border-width: 2px;
+   width:80%;
+   margin: auto;
+   padding: 20px;
+   border-radius: 10px;
+   font-size: large;
+   text-decoration: solid;
+   margin-bottom: 20px;
+   opacity: 0.5;
+}   
+
+.home{
+   text-align: center;
+   background-color: brown;
+   border-style: groove;
+   border-color: black;
+   border-width: 2px;
+   width: 80%;
+   margin: auto;
+   padding: 20px;
+   text-decoration: solid;
+   
+}
+
+.contact{
+   background-color:black;
+   color: aliceblue;
+   border-radius: 10px;
+   border-color: black;
+   border-style: groove;
+   border-width: 2px;
+   padding: 5px;
+   border-radius: 10px;
+   cursor: pointer;
+}
+.contact:hover{
+   font-size: large;
+   color: aliceblue;
+   background-color: aliceblue;
+}
